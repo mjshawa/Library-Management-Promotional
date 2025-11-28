@@ -1,0 +1,11 @@
+[
+    {
+        "book_id": 101,
+        "title": "milkshakes",
+        "author": "mjshawa",
+        "year_published": 2019,
+        "availability": "Available",
+        "borrower_name": "",
+        "date_borrowed": ""
+    }
+]
